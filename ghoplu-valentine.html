@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Ghoplu 💕</title>
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6e8,#ffeef5);
+font-family:'Poppins',Arial;
+}
+.card{
+background:white;
+padding:35px;
+border-radius:30px;
+text-align:center;
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+width:330px;
+}
+h1{
+color:#ff4d8d;
+}
+p{
+color:#555;
+font-size:16px;
+}
+button{
+padding:12px 26px;
+border:none;
+border-radius:40px;
+font-size:16px;
+margin:10px;
+cursor:pointer;
+}
+.yes{
+background:#ff4d8d;
+color:white;
+}
+.no{
+background:#eee;
+}
+</style>
+</head>
+
+<body>
+<div class="card">
+<h1>Hey Ghoplu 🐻💗</h1>
+
+<p>
+I was thinking about us…<br>
+and my heart started doing silly things 🙈💓
+</p>
+
+<h2 style="color:#ff4d8d;">Will you be my Valentine? 🌹</h2>
+
+<button class="yes" onclick="yesClicked()">YES 💕</button>
+<button class="no">NO 🙈</button>
+</div>
+
+<script>
+function yesClicked(){
+document.body.innerHTML = `
+<div style="
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6e8,#ffeef5);
+font-family:Poppins;
+text-align:center;">
+<div style="
+background:white;
+padding:40px;
+border-radius:30px;
+box-shadow:0 20px 40px rgba(0,0,0,0.15);">
+<h1 style="color:#ff4d8d;">YAYYYY 🥰💖</h1>
+<p style="font-size:18px;color:#555;">
+You’re officially my Valentine, Ghoplu 🐻💕<br><br>
+Now come here, I deserve hugs 😌🌹
+</p>
+</div>
+</div>
+`;
+}
+</script>
+
+</body>
+</html>
